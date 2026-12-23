@@ -1,10 +1,242 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>My Site</title>
-  </head>
-  <body>
-    <h1>Coming soon</h1>
-    <p>JAUNE ET BLANC LAB</p>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JAUNE ET BLANC LAB — Software studio, Biarritz</title>
+  <meta name="description" content="JAUNE ET BLANC LAB is a software studio in Biarritz, France, building mobile apps, web products and backends.">
+  <meta property="og:title" content="JAUNE ET BLANC LAB">
+  <meta property="og:description" content="Software studio in Biarritz, France: mobile apps, web products and backends.">
+  <meta property="og:url" content="https://jaunelab.com/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      --yellow: #FFD23F;
+      --yellow-soft: #FFF6D6;
+      --ink: #16140F;
+      --muted: #5C584D;
+      --line: #E9E4D6;
+      --white: #FFFFFF;
+      --max: 1080px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(255,255,255,.92);
+      backdrop-filter: saturate(180%) blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: .02em; text-decoration: none; }
+    .mark { width: 28px; height: 28px; flex: none; }
+    .nav ul { display: flex; gap: 28px; list-style: none; margin: 0; padding: 0; font-size: 15px; }
+    .nav ul a { text-decoration: none; color: var(--muted); }
+    .nav ul a:hover { color: var(--ink); }
+
+    .hero { padding: 112px 0 96px; position: relative; overflow: hidden; }
+    .hero::before {
+      content: ""; position: absolute; right: -180px; top: -120px;
+      width: 560px; height: 560px; border-radius: 50%;
+      background: var(--yellow); opacity: .9; z-index: -1;
+    }
+    .eyebrow { font-size: 14px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+    h1 { font-size: clamp(40px, 6vw, 68px); line-height: 1.05; letter-spacing: -.02em; margin: 16px 0 24px; max-width: 14ch; }
+    .lead { font-size: 20px; color: var(--muted); max-width: 46ch; margin: 0 0 36px; }
+    .btn {
+      display: inline-block; padding: 14px 24px; border-radius: 999px;
+      background: var(--ink); color: var(--white); text-decoration: none; font-weight: 600;
+    }
+    .btn:hover { background: #333; }
+    .btn.ghost { background: transparent; color: var(--ink); border: 1.5px solid var(--ink); margin-left: 10px; }
+    .btn.ghost:hover { background: var(--yellow-soft); }
+
+    section { padding: 88px 0; border-top: 1px solid var(--line); }
+    h2 { font-size: clamp(28px, 3.5vw, 38px); letter-spacing: -.01em; margin: 0 0 16px; }
+    .section-lead { color: var(--muted); font-size: 18px; max-width: 56ch; margin: 0 0 48px; }
+
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card { border: 1px solid var(--line); border-radius: 16px; padding: 28px; background: var(--white); }
+    .card .icon {
+      width: 44px; height: 44px; border-radius: 12px; background: var(--yellow);
+      display: grid; place-items: center; margin-bottom: 20px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 20px; }
+    .card p { margin: 0; color: var(--muted); }
+
+    .approach { background: var(--yellow-soft); border-top: none; }
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; counter-reset: step; }
+    .step { counter-increment: step; }
+    .step::before {
+      content: "0" counter(step); display: block; font-weight: 700; font-size: 14px;
+      letter-spacing: .1em; margin-bottom: 10px; color: var(--ink);
+      border-top: 2px solid var(--ink); padding-top: 12px;
+    }
+    .step h3 { margin: 0 0 6px; font-size: 18px; }
+    .step p { margin: 0; color: var(--muted); font-size: 15px; }
+
+    .about { display: grid; grid-template-columns: 1.2fr 1fr; gap: 56px; align-items: start; }
+    .facts { border: 1px solid var(--line); border-radius: 16px; padding: 8px 24px; }
+    .facts dl { margin: 0; }
+    .facts div { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+    .facts div:last-child { border-bottom: none; }
+    .facts dt { color: var(--muted); }
+    .facts dd { margin: 0; font-weight: 600; text-align: right; }
+
+    .contact { text-align: center; }
+    .contact .section-lead { margin-left: auto; margin-right: auto; }
+    .contact address { font-style: normal; color: var(--muted); margin-top: 28px; }
+
+    footer { border-top: 1px solid var(--line); padding: 32px 0; font-size: 14px; color: var(--muted); }
+    .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+    .legal { padding: 64px 0; font-size: 14px; color: var(--muted); }
+    .legal h2 { font-size: 22px; color: var(--ink); }
+    .legal h3 { font-size: 15px; color: var(--ink); margin: 24px 0 6px; }
+    .legal p { margin: 0 0 6px; max-width: 75ch; }
+
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+      .steps { grid-template-columns: 1fr 1fr; }
+      .about { grid-template-columns: 1fr; gap: 32px; }
+      .nav ul { display: none; }
+      .hero { padding: 72px 0 64px; }
+      .hero::before { width: 200px; height: 200px; right: -100px; top: -100px; }
+      .btn.ghost { margin: 12px 0 0; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="JAUNE ET BLANC LAB home">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#FFD23F" stroke="#16140F" stroke-width="2"/><path d="M16 1a15 15 0 0 1 0 30z" fill="#16140F"/><circle cx="16" cy="16" r="5" fill="#fff" stroke="#16140F" stroke-width="2"/></svg>
+      JAUNE ET BLANC LAB
+    </a>
+    <nav>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#about">Company</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Software studio · Biarritz, France</div>
+      <h1>We build software that ships.</h1>
+      <p class="lead">JAUNE ET BLANC LAB designs and develops mobile apps, web products and the backends behind them, from first prototype to App Store release.</p>
+      <a class="btn" href="#contact">Start a project</a>
+      <a class="btn ghost" href="#services">What we do</a>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>Services</h2>
+      <p class="section-lead">Custom software development for startups and established businesses, written in-house.</p>
+      <div class="grid">
+        <article class="card">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#16140F" stroke-width="2" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div>
+          <h3>Mobile apps</h3>
+          <p>Native iOS and Android apps built with Swift and Kotlin: architecture, UI, performance and store releases.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#16140F" stroke-width="2" stroke-linecap="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div>
+          <h3>Web &amp; backend</h3>
+          <p>Web applications, APIs and cloud infrastructure that are dependable and straightforward to maintain.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#16140F" stroke-width="2" stroke-linecap="round"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/></svg></div>
+          <h3>Technical consulting</h3>
+          <p>Code audits, architecture reviews, CI/CD set-up and hands-on help to get a stuck project moving again.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="approach" class="approach">
+    <div class="wrap">
+      <h2>How we work</h2>
+      <p class="section-lead">Small, senior, direct. You talk to the people writing the code.</p>
+      <div class="steps">
+        <div class="step"><h3>Discover</h3><p>We clarify goals, users and constraints, then agree on a scope and estimate.</p></div>
+        <div class="step"><h3>Design</h3><p>Architecture and interface designs, validated with you before we build.</p></div>
+        <div class="step"><h3>Build</h3><p>Short iterations with working builds you can try every week.</p></div>
+        <div class="step"><h3>Launch &amp; support</h3><p>Release, monitoring and ongoing maintenance as your product grows.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <h2>The company</h2>
+        <p class="section-lead" style="margin-bottom:20px">JAUNE ET BLANC LAB is an independent software studio based on the Basque coast in Biarritz, France.</p>
+        <p class="section-lead">We work with clients in France and across Europe, in English and French, on products where quality and long-term maintainability matter.</p>
+      </div>
+      <div class="facts">
+        <dl>
+          <div><dt>Legal name</dt><dd>JAUNE ET BLANC LAB</dd></div>
+          <div><dt>Legal form</dt><dd>SAS (single shareholder)</dd></div>
+          <div><dt>Founded</dt><dd>2025</dd></div>
+          <div><dt>Headquarters</dt><dd>Biarritz, France</dd></div>
+          <div><dt>SIREN</dt><dd>994 173 102</dd></div>
+          <div><dt>VAT number</dt><dd>FR81994173102</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Let's talk about your project</h2>
+      <p class="section-lead">Tell us what you're building. We usually reply within one business day.</p>
+      <a class="btn" href="mailto:contact@jaunelab.com">contact@jaunelab.com</a>
+      <address>JAUNE ET BLANC LAB · 7 rue Bon Air · 64200 Biarritz · France</address>
+    </div>
+  </section>
+
+  <section id="legal" class="legal" lang="fr">
+    <div class="wrap">
+      <h2>Mentions légales</h2>
+      <h3>Éditeur du site</h3>
+      <p>JAUNE ET BLANC LAB, société par actions simplifiée unipersonnelle (SASU) au capital de 100 €.</p>
+      <p>Siège social : 7 rue Bon Air, 64200 Biarritz, France.</p>
+      <p>RCS Bayonne 994 173 102 · SIRET 994 173 102 00017 · TVA intracommunautaire FR81994173102.</p>
+      <p>Contact : contact@jaunelab.com</p>
+      <p>Directeur de la publication : le Président de JAUNE ET BLANC LAB.</p>
+      <h3>Hébergement</h3>
+      <p>GitHub, Inc., 88 Colin P Kelly Jr Street, San Francisco, CA 94107, États-Unis.</p>
+      <h3>Données personnelles</h3>
+      <p>Ce site ne dépose aucun cookie et ne collecte aucune donnée personnelle. Les informations transmises par e-mail ne sont utilisées que pour répondre à votre demande.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="y">2026</span> JAUNE ET BLANC LAB. All rights reserved.</span>
+    <a href="#legal">Mentions légales</a>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
 </html>
