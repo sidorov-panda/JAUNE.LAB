@@ -236,7 +236,7 @@
     <div class="wrap">
       <h2>Let's talk about your project</h2>
       <p class="section-lead">Tell us what you're building. We usually reply within one business day.</p>
-      <a class="btn js-mail" href="#contact">Contact us</a>
+      <a class="btn" href="mailto:contact@jaunelab.com?subject=Project%20inquiry">Contact us</a>
     </div>
   </section>
 
@@ -247,7 +247,7 @@
       <p>JAUNE ET BLANC LAB, société par actions simplifiée unipersonnelle (SASU) au capital de 100 €.</p>
       <p>Siège social : 7 rue Bon Air, 64200 Biarritz, France.</p>
       <p>RCS Bayonne 994 173 102 · TVA intracommunautaire FR81994173102.</p>
-      <p>Téléphone : <a href="tel:+33753872053">07 53 87 20 53</a> · E-mail : <a class="js-mail" href="#contact">nous écrire</a></p>
+      <p>Téléphone : <a href="tel:+33753872053">07 53 87 20 53</a> · E-mail : <a href="mailto:contact@jaunelab.com">contact@jaunelab.com</a></p>
       <p>Direction de la publication : Yulia Sidorova.</p>
       <h3>Hébergement</h3>
       <p>GitHub, Inc., 88 Colin P Kelly Jr Street, San Francisco, CA 94107, États-Unis · Téléphone : +1 877 448 4820.</p>
@@ -265,13 +265,6 @@
 </footer>
 <script>
   document.getElementById('y').textContent = new Date().getFullYear();
-  document.querySelectorAll('.js-mail').forEach(function (el) {
-    el.addEventListener('click', function (e) {
-      e.preventDefault();
-      var u = ['ody344', 'sol'].join('.'), d = ['gmail', 'com'].join('.');
-      window.location.href = 'mailto:' + u + '@' + d + '?subject=' + encodeURIComponent('Project inquiry — JAUNE ET BLANC LAB');
-    });
-  });
 </script>
 </body>
 </html>
