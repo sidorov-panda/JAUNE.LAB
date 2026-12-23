@@ -78,6 +78,15 @@
     .card h3 { margin: 0 0 8px; font-size: 20px; }
     .card p { margin: 0; color: var(--muted); }
 
+    .app { display: grid; grid-template-columns: 128px 1fr; gap: 36px; align-items: start;
+      border: 1px solid var(--line); border-radius: 20px; padding: 36px; }
+    .app img { width: 128px; height: 128px; border-radius: 28px; box-shadow: 0 6px 20px rgba(0,0,0,.12); }
+    .app h3 { margin: 0 0 4px; font-size: 26px; }
+    .app .tag { font-size: 14px; color: var(--muted); margin: 0 0 16px; }
+    .app p { margin: 0 0 16px; color: var(--muted); max-width: 62ch; }
+    .app ul { margin: 0 0 24px; padding-left: 20px; color: var(--muted); }
+    .app li { margin-bottom: 4px; }
+
     .approach { background: var(--yellow-soft); border-top: none; }
     .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; counter-reset: step; }
     .step { counter-increment: step; }
@@ -105,6 +114,8 @@
       .grid { grid-template-columns: 1fr; }
       .grid .card, .grid .card.wide { grid-column: auto; }
       .steps { grid-template-columns: 1fr 1fr; }
+      .app { grid-template-columns: 1fr; gap: 20px; padding: 24px; }
+      .app img { width: 96px; height: 96px; border-radius: 22px; }
       .nav ul { display: none; }
       .hero { padding: 72px 0 64px; }
       .hero::before { width: 200px; height: 200px; right: -100px; top: -100px; }
@@ -123,6 +134,7 @@
     <nav>
       <ul>
         <li><a href="#services">Services</a></li>
+        <li><a href="#work">Work</a></li>
         <li><a href="#approach">Approach</a></li>
         <li><a href="#about">Company</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -173,6 +185,27 @@
           <p>Code audits, architecture reviews, CI/CD set-up and hands-on help to get a stuck project moving again.</p>
         </article>
       </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Our work</h2>
+      <p class="section-lead">Products we design, build and ship ourselves.</p>
+      <article class="app">
+        <img src="img/stashkey.jpg" alt="StashKey app icon" width="128" height="128" loading="lazy">
+        <div>
+          <h3>StashKey</h3>
+          <p class="tag">iPhone app · Utilities · Free</p>
+          <p>StashKey keeps the things you type most right inside your keyboard, so you can drop them into any app with a single tap. Add items once in the app, then switch to the StashKey keyboard in any text field to paste them instantly.</p>
+          <ul>
+            <li>Gift cards, secure notes and ID details, one tap away</li>
+            <li>Built-in authenticator for two-factor (TOTP) codes</li>
+            <li>Private by design: everything stays on the device, no data leaves the phone</li>
+          </ul>
+          <a class="btn" href="https://apps.apple.com/fr/app/stashkey/id6773879816?l=en-GB" target="_blank" rel="noopener">View on the App Store</a>
+        </div>
+      </article>
     </div>
   </section>
 
