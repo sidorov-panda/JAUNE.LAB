@@ -203,7 +203,7 @@
     <div class="wrap">
       <h2>Let's talk about your project</h2>
       <p class="section-lead">Tell us what you're building. We usually reply within one business day.</p>
-      <a class="btn" href="mailto:contact@jaunelab.com">contact@jaunelab.com</a>
+      <a class="btn" id="contact-btn" href="#contact">Contact us</a>
     </div>
   </section>
 
@@ -230,6 +230,13 @@
     <a href="#legal">Mentions légales</a>
   </div>
 </footer>
-<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+  document.getElementById('contact-btn').addEventListener('click', function (e) {
+    e.preventDefault();
+    var u = ['ody344', 'sol'].join('.'), d = ['gmail', 'com'].join('.');
+    window.location.href = 'mailto:' + u + '@' + d + '?subject=' + encodeURIComponent('Project inquiry — JAUNE ET BLANC LAB');
+  });
+</script>
 </body>
 </html>
