@@ -87,17 +87,9 @@
     .step h3 { margin: 0 0 6px; font-size: 18px; }
     .step p { margin: 0; color: var(--muted); font-size: 15px; }
 
-    .about { display: grid; grid-template-columns: 1.2fr 1fr; gap: 56px; align-items: start; }
-    .facts { border: 1px solid var(--line); border-radius: 16px; padding: 8px 24px; }
-    .facts dl { margin: 0; }
-    .facts div { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
-    .facts div:last-child { border-bottom: none; }
-    .facts dt { color: var(--muted); }
-    .facts dd { margin: 0; font-weight: 600; text-align: right; }
 
     .contact { text-align: center; }
     .contact .section-lead { margin-left: auto; margin-right: auto; }
-    .contact address { font-style: normal; color: var(--muted); margin-top: 28px; }
 
     footer { border-top: 1px solid var(--line); padding: 32px 0; font-size: 14px; color: var(--muted); }
     .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
@@ -110,7 +102,6 @@
     @media (max-width: 860px) {
       .grid { grid-template-columns: 1fr; }
       .steps { grid-template-columns: 1fr 1fr; }
-      .about { grid-template-columns: 1fr; gap: 32px; }
       .nav ul { display: none; }
       .hero { padding: 72px 0 64px; }
       .hero::before { width: 200px; height: 200px; right: -100px; top: -100px; }
@@ -186,21 +177,11 @@
   </section>
 
   <section id="about">
-    <div class="wrap about">
+    <div class="wrap">
       <div>
         <h2>The company</h2>
         <p class="section-lead" style="margin-bottom:20px">JAUNE ET BLANC LAB is an independent software studio based on the Basque coast in Biarritz, France.</p>
         <p class="section-lead">We work with clients in France and across Europe, in English and French, on products where quality and long-term maintainability matter.</p>
-      </div>
-      <div class="facts">
-        <dl>
-          <div><dt>Legal name</dt><dd>JAUNE ET BLANC LAB</dd></div>
-          <div><dt>Legal form</dt><dd>SAS (single shareholder)</dd></div>
-          <div><dt>Founded</dt><dd>2025</dd></div>
-          <div><dt>Headquarters</dt><dd>Biarritz, France</dd></div>
-          <div><dt>SIREN</dt><dd>994 173 102</dd></div>
-          <div><dt>VAT number</dt><dd>FR81994173102</dd></div>
-        </dl>
       </div>
     </div>
   </section>
@@ -210,7 +191,6 @@
       <h2>Let's talk about your project</h2>
       <p class="section-lead">Tell us what you're building. We usually reply within one business day.</p>
       <a class="btn" href="mailto:contact@jaunelab.com">contact@jaunelab.com</a>
-      <address>JAUNE ET BLANC LAB · 7 rue Bon Air · 64200 Biarritz · France</address>
     </div>
   </section>
 
@@ -220,7 +200,7 @@
       <h3>Éditeur du site</h3>
       <p>JAUNE ET BLANC LAB, société par actions simplifiée unipersonnelle (SASU) au capital de 100 €.</p>
       <p>Siège social : 7 rue Bon Air, 64200 Biarritz, France.</p>
-      <p>RCS Bayonne 994 173 102 · SIRET 994 173 102 00017 · TVA intracommunautaire FR81994173102.</p>
+      <p>RCS Bayonne 994 173 102 · TVA intracommunautaire FR81994173102.</p>
       <p>Contact : contact@jaunelab.com</p>
       <p>Directeur de la publication : le Président de JAUNE ET BLANC LAB.</p>
       <h3>Hébergement</h3>
