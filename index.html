@@ -64,6 +64,9 @@
     .btn.ghost:hover { background: var(--yellow-soft); }
     .btns { display: flex; flex-wrap: wrap; gap: 10px; }
     .btns .btn.ghost { margin-left: 0; }
+    .btns { align-items: center; }
+    .store-badge { display: inline-block; line-height: 0; margin: -13px; }
+    .store-badge img { height: 82px; width: auto; }
 
     section { padding: 88px 0; border-top: 1px solid var(--line); }
     h2 { font-size: clamp(28px, 3.5vw, 38px); letter-spacing: -.01em; margin: 0 0 16px; }
@@ -82,7 +85,7 @@
 
     .app { display: grid; grid-template-columns: 128px 1fr; gap: 36px; align-items: start;
       border: 1px solid var(--line); border-radius: 20px; padding: 36px; }
-    .app img { width: 128px; height: 128px; border-radius: 28px; box-shadow: 0 6px 20px rgba(0,0,0,.12); }
+    .app > img { width: 128px; height: 128px; border-radius: 28px; box-shadow: 0 6px 20px rgba(0,0,0,.12); }
     .app h3 { margin: 0 0 4px; font-size: 26px; }
     .app .tag { font-size: 14px; color: var(--muted); margin: 0 0 16px; }
     .app p { margin: 0 0 16px; color: var(--muted); max-width: 62ch; }
@@ -107,6 +110,7 @@
 
     footer { border-top: 1px solid var(--line); padding: 32px 0; font-size: 14px; color: var(--muted); }
     .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .trademark { margin: 12px 0 0; font-size: 12px; }
 
     .legal { padding: 64px 0; font-size: 14px; color: var(--muted); }
     .legal h2 { font-size: 22px; color: var(--ink); }
@@ -118,7 +122,7 @@
       .grid .card, .grid .card.wide { grid-column: auto; }
       .steps { grid-template-columns: 1fr 1fr; }
       .app { grid-template-columns: 1fr; gap: 20px; padding: 24px; }
-      .app img { width: 96px; height: 96px; border-radius: 22px; }
+      .app > img { width: 96px; height: 96px; border-radius: 22px; }
       .nav ul { display: none; }
       .hero { padding: 72px 0 64px; }
       .hero::before { width: 200px; height: 200px; right: -100px; top: -100px; }
@@ -221,7 +225,7 @@
             <li>No ads, no purchases, no account, and it plays offline</li>
           </ul>
           <div class="btns">
-            <a class="btn" href="https://play.google.com/store/apps/details?id=com.sidorovpanda.flowertd" target="_blank" rel="noopener">Get it on Google Play</a>
+            <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.sidorovpanda.flowertd" target="_blank" rel="noopener"><img src="img/google-play-badge.png" alt="Get it on Google Play" width="212" height="82"></a>
             <a class="btn ghost" href="/flowers/" target="_blank" rel="noopener">Play in your browser</a>
           </div>
         </div>
@@ -238,7 +242,7 @@
             <li>No account, no ads, no analytics: your data stays on your device and it works offline</li>
           </ul>
           <div class="btns">
-            <a class="btn" href="https://play.google.com/store/apps/details?id=app.frida.budget" target="_blank" rel="noopener">Get it on Google Play</a>
+            <a class="store-badge" href="https://play.google.com/store/apps/details?id=app.frida.budget" target="_blank" rel="noopener"><img src="img/google-play-badge.png" alt="Get it on Google Play" width="212" height="82"></a>
             <a class="btn ghost" href="/frida/" target="_blank" rel="noopener">Open in your browser</a>
           </div>
         </div>
@@ -299,6 +303,7 @@
     <span>© <span id="y">2026</span> JAUNE ET BLANC LAB. All rights reserved.</span>
     <a href="#legal">Mentions légales</a>
   </div>
+  <div class="wrap"><p class="trademark">Google Play and the Google Play logo are trademarks of Google LLC.</p></div>
 </footer>
 <script>
   document.getElementById('y').textContent = new Date().getFullYear();
