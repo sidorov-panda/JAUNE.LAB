@@ -62,6 +62,8 @@
     .btn:hover { background: #333; }
     .btn.ghost { background: transparent; color: var(--ink); border: 1.5px solid var(--ink); margin-left: 10px; }
     .btn.ghost:hover { background: var(--yellow-soft); }
+    .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btns .btn.ghost { margin-left: 0; }
 
     section { padding: 88px 0; border-top: 1px solid var(--line); }
     h2 { font-size: clamp(28px, 3.5vw, 38px); letter-spacing: -.01em; margin: 0 0 16px; }
@@ -218,7 +220,10 @@
             <li>Insects with habits: beetles chew vines, wasps fly over them, and the queen arrives in the last wave</li>
             <li>No ads, no purchases, no account, and it plays offline</li>
           </ul>
-          <a class="btn" href="/flowers/" target="_blank" rel="noopener">Play in your browser</a>
+          <div class="btns">
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.sidorovpanda.flowertd" target="_blank" rel="noopener">Get it on Google Play</a>
+            <a class="btn ghost" href="/flowers/" target="_blank" rel="noopener">Play in your browser</a>
+          </div>
         </div>
       </article>
       <article class="app">
@@ -232,7 +237,10 @@
             <li>Any income in any currency, each with its own tax rate</li>
             <li>No account, no ads, no analytics: your data stays on your device and it works offline</li>
           </ul>
-          <a class="btn" href="/frida/" target="_blank" rel="noopener">Open in your browser</a>
+          <div class="btns">
+            <a class="btn" href="https://play.google.com/store/apps/details?id=app.frida.budget" target="_blank" rel="noopener">Get it on Google Play</a>
+            <a class="btn ghost" href="/frida/" target="_blank" rel="noopener">Open in your browser</a>
+          </div>
         </div>
       </article>
     </div>
